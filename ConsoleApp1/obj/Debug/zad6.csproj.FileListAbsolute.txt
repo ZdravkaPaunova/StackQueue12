@@ -1,0 +1,8 @@
+C:\Users\Admin\source\repos\StackQueue12nomer\ConsoleApp1\obj\Debug\zad6.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\StackQueue12nomer\ConsoleApp1\obj\Debug\zad6.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\StackQueue12nomer\ConsoleApp1\bin\Debug\zad6.exe.config
+C:\Users\Admin\source\repos\StackQueue12nomer\ConsoleApp1\bin\Debug\zad6.exe
+C:\Users\Admin\source\repos\StackQueue12nomer\ConsoleApp1\bin\Debug\zad6.pdb
+C:\Users\Admin\source\repos\StackQueue12nomer\ConsoleApp1\obj\Debug\zad6.exe
+C:\Users\Admin\source\repos\StackQueue12nomer\ConsoleApp1\obj\Debug\zad6.pdb
+C:\Users\Admin\source\repos\StackQueue12nomer\ConsoleApp1\obj\Debug\zad6.exe.config

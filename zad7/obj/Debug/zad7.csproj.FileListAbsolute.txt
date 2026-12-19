@@ -1,0 +1,8 @@
+C:\Users\Admin\source\repos\StackQueue12nomer\zad7\bin\Debug\zad7.exe.config
+C:\Users\Admin\source\repos\StackQueue12nomer\zad7\bin\Debug\zad7.exe
+C:\Users\Admin\source\repos\StackQueue12nomer\zad7\bin\Debug\zad7.pdb
+C:\Users\Admin\source\repos\StackQueue12nomer\zad7\obj\Debug\zad7.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\StackQueue12nomer\zad7\obj\Debug\zad7.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\StackQueue12nomer\zad7\obj\Debug\zad7.exe
+C:\Users\Admin\source\repos\StackQueue12nomer\zad7\obj\Debug\zad7.pdb
+C:\Users\Admin\source\repos\StackQueue12nomer\zad7\obj\Debug\zad7.exe.config

@@ -1,0 +1,8 @@
+C:\Users\Admin\source\repos\StackQueue12nomer\StackQueue12nomer\bin\Debug\StackQueue12nomer.exe.config
+C:\Users\Admin\source\repos\StackQueue12nomer\StackQueue12nomer\bin\Debug\StackQueue12nomer.exe
+C:\Users\Admin\source\repos\StackQueue12nomer\StackQueue12nomer\bin\Debug\StackQueue12nomer.pdb
+C:\Users\Admin\source\repos\StackQueue12nomer\StackQueue12nomer\obj\Debug\zad3.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\StackQueue12nomer\StackQueue12nomer\obj\Debug\zad3.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\StackQueue12nomer\StackQueue12nomer\obj\Debug\StackQueue12nomer.exe
+C:\Users\Admin\source\repos\StackQueue12nomer\StackQueue12nomer\obj\Debug\StackQueue12nomer.pdb
+C:\Users\Admin\source\repos\StackQueue12nomer\StackQueue12nomer\obj\Debug\StackQueue12nomer.exe.config
